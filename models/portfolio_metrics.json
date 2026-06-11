@@ -1,0 +1,23 @@
+{
+    "Conservative": {
+        "Expected_Return": 0.2744948317008436,
+        "Volatility": 0.3491949073695711,
+        "Sharpe": 0.7816618373005688,
+        "Sortino": 1.0891927057573851,
+        "Max_Drawdown": -0.6609719378960184
+    },
+    "Balanced": {
+        "Expected_Return": 0.3121300173030255,
+        "Volatility": 0.406759969593742,
+        "Sharpe": 0.7782368912075797,
+        "Sortino": 1.069009740070069,
+        "Max_Drawdown": -0.7295811255778129
+    },
+    "Aggressive": {
+        "Expected_Return": 0.2733420018499154,
+        "Volatility": 0.46053928174068437,
+        "Sharpe": 0.6022492050639764,
+        "Sortino": 0.7873188629591383,
+        "Max_Drawdown": -0.8777705815308886
+    }
+}
