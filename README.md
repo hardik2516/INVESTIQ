@@ -1,9 +1,11 @@
 # 💼 InvestIQ — Institutional-Grade Investment Operating System
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit App](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Streamlit App](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)](https://investiq-hvmdnppx27hznakuhm85ne.streamlit.app/)
 [![XGBoost](https://img.shields.io/badge/Machine_Learning-XGBoost-orange.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://xgboost.readthedocs.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+
+🔗 **Live Application**: [investiq-hvmdnppx27hznakuhm85ne.streamlit.app](https://investiq-hvmdnppx27hznakuhm85ne.streamlit.app/)
 
 **InvestIQ** is a state-of-the-art Quant and Portfolio Intelligence platform. Built for institutional-grade market analysis, risk assessment, and active allocation decisions, it leverages machine learning pipelines (XGBoost) and SHAP explainability to provide deep insights into equities.
 
